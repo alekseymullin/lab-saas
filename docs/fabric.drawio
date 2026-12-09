@@ -1,0 +1,208 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram name="01  •  CLOS" id="p1">
+    <mxGraphModel page="1" pageScale="1" pageWidth="1680" pageHeight="960" grid="1" gridSize="10" background="#F5F8FB">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Сеть ЦОД   /   физические подключения" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontColor=#132D45;fontFamily=Arial;fontSize=34;align=left;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="48" y="24" width="1280" height="52" />
+        </mxCell>
+        <mxCell id="subtitle" value="AS 65000   •   iBGP EVPN между loopback   /   восемь eBGP-линий IPv4 /31   /   MTU 9216   /   VTEP на leaf" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontColor=#50687B;fontFamily=Arial;fontSize=19;align=left;verticalAlign=middle;fontStyle=0;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="50" y="80" width="1490" height="30" />
+        </mxCell>
+        <mxCell id="number" value="01    CLOS" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#132D45;strokeColor=none;strokeWidth=1.5;fontColor=white;fontFamily=Arial;fontSize=17;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="1450" y="26" width="180" height="42" />
+        </mxCell>
+        <mxCell id="spine-1" value="spine-1   /   RR 1&#10;10.255.0.1    ·    AS 65100" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#132D45;strokeColor=#132D45;strokeWidth=1.5;fontColor=white;fontFamily=Arial;fontSize=21;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="340" y="140" width="360" height="88" />
+        </mxCell>
+        <mxCell id="spine-2" value="spine-2   /   RR 2&#10;10.255.0.2    ·    AS 65100" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#132D45;strokeColor=#132D45;strokeWidth=1.5;fontColor=white;fontFamily=Arial;fontSize=21;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="980" y="140" width="360" height="88" />
+        </mxCell>
+        <mxCell id="leaf-1" value="leaf-1   /   AS 65201&#10;10.255.0.11&#10;ES 1   ·   DF" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#E1EFF5;strokeColor=#76AFC2;strokeWidth=1.5;fontColor=#132D45;fontFamily=Arial;fontSize=19;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="60" y="398" width="304" height="108" />
+        </mxCell>
+        <mxCell id="e8" style="edgeStyle=none;endArrow=none;startArrow=none;strokeColor=#19739A;strokeWidth=3;exitX=0.125;exitY=1;entryX=0.25;entryY=0;dashed=0;" source="spine-1" target="leaf-1" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e9" style="edgeStyle=none;endArrow=none;startArrow=none;strokeColor=#007A72;strokeWidth=3;exitX=0.125;exitY=1;entryX=0.75;entryY=0;dashed=0;" source="spine-2" target="leaf-1" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="leaf-2" value="leaf-2   /   AS 65202&#10;10.255.0.12&#10;ES 1   ·   non-DF" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#E1EFF5;strokeColor=#76AFC2;strokeWidth=1.5;fontColor=#132D45;fontFamily=Arial;fontSize=19;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="452" y="398" width="304" height="108" />
+        </mxCell>
+        <mxCell id="e11" style="edgeStyle=none;endArrow=none;startArrow=none;strokeColor=#19739A;strokeWidth=3;exitX=0.375;exitY=1;entryX=0.25;entryY=0;dashed=0;" source="spine-1" target="leaf-2" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e12" style="edgeStyle=none;endArrow=none;startArrow=none;strokeColor=#007A72;strokeWidth=3;exitX=0.375;exitY=1;entryX=0.75;entryY=0;dashed=0;" source="spine-2" target="leaf-2" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="leaf-3" value="leaf-3   /   AS 65203&#10;10.255.0.13&#10;Primary" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#E1EFF5;strokeColor=#76AFC2;strokeWidth=1.5;fontColor=#132D45;fontFamily=Arial;fontSize=19;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="858" y="398" width="304" height="108" />
+        </mxCell>
+        <mxCell id="e14" style="edgeStyle=none;endArrow=none;startArrow=none;strokeColor=#19739A;strokeWidth=3;exitX=0.625;exitY=1;entryX=0.25;entryY=0;dashed=0;" source="spine-1" target="leaf-3" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e15" style="edgeStyle=none;endArrow=none;startArrow=none;strokeColor=#007A72;strokeWidth=3;exitX=0.625;exitY=1;entryX=0.75;entryY=0;dashed=0;" source="spine-2" target="leaf-3" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="leaf-4" value="leaf-4   /   AS 65204&#10;10.255.0.14&#10;Secondary   ·   Border" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#E1EFF5;strokeColor=#76AFC2;strokeWidth=1.5;fontColor=#132D45;fontFamily=Arial;fontSize=19;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="1278" y="398" width="304" height="108" />
+        </mxCell>
+        <mxCell id="e17" style="edgeStyle=none;endArrow=none;startArrow=none;strokeColor=#19739A;strokeWidth=3;exitX=0.875;exitY=1;entryX=0.25;entryY=0;dashed=0;" source="spine-1" target="leaf-4" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e18" style="edgeStyle=none;endArrow=none;startArrow=none;strokeColor=#007A72;strokeWidth=3;exitX=0.875;exitY=1;entryX=0.75;entryY=0;dashed=0;" source="spine-2" target="leaf-4" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e19" style="edgeStyle=none;endArrow=none;startArrow=none;strokeColor=#96651B;strokeWidth=4;exitX=1;exitY=0.53;entryX=0;entryY=0.53;dashed=0;" source="leaf-3" target="leaf-4" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="peer" value="peer0" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#F5F8FB;strokeColor=none;strokeWidth=1.5;fontColor=#815615;fontFamily=Arial;fontSize=17;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="1166" y="411" width="108" height="32" />
+        </mxCell>
+        <mxCell id="srv-4" value="srv-4   /   110&#10;10.10.10.14&#10;802.1Q   ·   TC" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FFF2EF;strokeColor=#B2483B;strokeWidth=1.5;fontColor=#B2483B;fontFamily=Arial;fontSize=17;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="24.0" y="648" width="166" height="103" />
+        </mxCell>
+        <mxCell id="e22" style="edgeStyle=none;endArrow=none;startArrow=none;strokeColor=#B2483B;strokeWidth=2.7;exitX=0.18;exitY=1;entryX=0.5;entryY=0;dashed=0;" source="leaf-1" target="srv-4" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="srv-5" value="srv-5   /   210&#10;10.10.10.11&#10;BLUE" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#EDF3FF;strokeColor=#295EB2;strokeWidth=1.5;fontColor=#295EB2;fontFamily=Arial;fontSize=17;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="207.0" y="648" width="166" height="103" />
+        </mxCell>
+        <mxCell id="e24" style="edgeStyle=none;endArrow=none;startArrow=none;strokeColor=#295EB2;strokeWidth=2.7;exitX=0.65;exitY=1;entryX=0.5;entryY=0;dashed=0;" source="leaf-1" target="srv-5" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="srv-1" value="srv-1   /   110&#10;10.10.10.11&#10;MH   ·   LACP" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FFF2EF;strokeColor=#B2483B;strokeWidth=1.5;fontColor=#B2483B;fontFamily=Arial;fontSize=17;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="402.0" y="648" width="218" height="103" />
+        </mxCell>
+        <mxCell id="e26" style="edgeStyle=none;endArrow=none;startArrow=none;strokeColor=#B2483B;strokeWidth=2.7;exitX=0.94;exitY=1;entryX=0.26;entryY=0;dashed=0;" source="leaf-1" target="srv-1" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e27" style="edgeStyle=none;endArrow=none;startArrow=none;strokeColor=#B2483B;strokeWidth=2.7;exitX=0.39;exitY=1;entryX=0.74;entryY=0;dashed=0;" source="leaf-2" target="srv-1" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="srv-2" value="srv-2   /   110&#10;10.10.10.12&#10;RED" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FFF2EF;strokeColor=#B2483B;strokeWidth=1.5;fontColor=#B2483B;fontFamily=Arial;fontSize=17;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="628.0" y="648" width="166" height="103" />
+        </mxCell>
+        <mxCell id="e29" style="edgeStyle=none;endArrow=none;startArrow=none;strokeColor=#B2483B;strokeWidth=2.7;exitX=0.09;exitY=1;entryX=0.5;entryY=0;dashed=0;" source="leaf-3" target="srv-2" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="srv-6" value="srv-6   /   210&#10;10.10.10.16&#10;BLUE" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#EDF3FF;strokeColor=#295EB2;strokeWidth=1.5;fontColor=#295EB2;fontFamily=Arial;fontSize=17;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="803.0" y="648" width="166" height="103" />
+        </mxCell>
+        <mxCell id="e31" style="edgeStyle=none;endArrow=none;startArrow=none;strokeColor=#295EB2;strokeWidth=2.7;exitX=0.45;exitY=1;entryX=0.5;entryY=0;dashed=0;" source="leaf-3" target="srv-6" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="srv-7" value="srv-7   /   220&#10;10.10.20.17&#10;LACP   ·   pair" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#EDF3FF;strokeColor=#295EB2;strokeWidth=1.5;fontColor=#295EB2;fontFamily=Arial;fontSize=17;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="978.0" y="648" width="166" height="103" />
+        </mxCell>
+        <mxCell id="e33" style="edgeStyle=none;endArrow=none;startArrow=none;strokeColor=#295EB2;strokeWidth=2.7;exitX=0.9;exitY=1;entryX=0.26;entryY=0;dashed=0;" source="leaf-3" target="srv-7" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e34" style="edgeStyle=none;endArrow=none;startArrow=none;strokeColor=#295EB2;strokeWidth=2.7;exitX=0.12;exitY=1;entryX=0.74;entryY=0;dashed=0;" source="leaf-4" target="srv-7" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="srv-3" value="srv-3   /   120&#10;10.10.20.13&#10;RED" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FFF2EF;strokeColor=#B2483B;strokeWidth=1.5;fontColor=#B2483B;fontFamily=Arial;fontSize=17;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="1153.0" y="648" width="166" height="103" />
+        </mxCell>
+        <mxCell id="e36" style="edgeStyle=none;endArrow=none;startArrow=none;strokeColor=#B2483B;strokeWidth=2.7;exitX=0.31;exitY=1;entryX=0.5;entryY=0;dashed=0;" source="leaf-4" target="srv-3" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="srv-8" value="srv-8   /   230&#10;10.10.30.18&#10;BLUE" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#EDF3FF;strokeColor=#295EB2;strokeWidth=1.5;fontColor=#295EB2;fontFamily=Arial;fontSize=17;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="1328.0" y="648" width="166" height="103" />
+        </mxCell>
+        <mxCell id="e38" style="edgeStyle=none;endArrow=none;startArrow=none;strokeColor=#295EB2;strokeWidth=2.7;exitX=0.57;exitY=1;entryX=0.5;entryY=0;dashed=0;" source="leaf-4" target="srv-8" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="outside" value="outside&#10;198.51.100.2&#10;RED" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FFF8E9;strokeColor=#B78B43;strokeWidth=1.5;fontColor=#765212;fontFamily=Arial;fontSize=17;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="1503" y="648" width="160" height="103" />
+        </mxCell>
+        <mxCell id="e40" style="edgeStyle=none;endArrow=none;startArrow=none;strokeColor=#A97B34;strokeWidth=2.6;exitX=0.87;exitY=1;entryX=0.5;entryY=0;dashed=0;" source="leaf-4" target="outside" parent="1" edge="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="labnote" value="EVPN MH   /   VLAN 110&#10;Type 1, 2, 4" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#D1DFEA;strokeWidth=1.5;fontColor=#132D45;fontFamily=Arial;fontSize=16;align=center;verticalAlign=middle;fontStyle=0;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="356" y="532" width="328" height="52" />
+        </mxCell>
+        <mxCell id="mc" value="Пара LACP   /   VLAN 220&#10;Прототип двухшассийного LACP" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#D1DFEA;strokeWidth=1.5;fontColor=#132D45;fontFamily=Arial;fontSize=16;align=center;verticalAlign=middle;fontStyle=0;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="1011" y="533" width="302" height="52" />
+        </mxCell>
+        <mxCell id="ops" value="ops   /   OOB&#10;172.29.99.254" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#007A72;strokeColor=#007A72;strokeWidth=1.5;fontColor=white;fontFamily=Arial;fontSize=19;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="48" y="811" width="236" height="96" />
+        </mxCell>
+        <mxCell id="ospine-1" value="spine-1   ·   oob0&#10;172.29.99.1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#E2F3F0;strokeColor=#95C8BD;strokeWidth=1.5;fontColor=#146257;fontFamily=Arial;fontSize=17;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="318" y="819" width="200" height="80" />
+        </mxCell>
+        <mxCell id="ospine-2" value="spine-2   ·   oob0&#10;172.29.99.2" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#E2F3F0;strokeColor=#95C8BD;strokeWidth=1.5;fontColor=#146257;fontFamily=Arial;fontSize=17;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="539" y="819" width="200" height="80" />
+        </mxCell>
+        <mxCell id="oleaf-1" value="leaf-1   ·   oob0&#10;172.29.99.11" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#E2F3F0;strokeColor=#95C8BD;strokeWidth=1.5;fontColor=#146257;fontFamily=Arial;fontSize=17;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="760" y="819" width="200" height="80" />
+        </mxCell>
+        <mxCell id="oleaf-2" value="leaf-2   ·   oob0&#10;172.29.99.12" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#E2F3F0;strokeColor=#95C8BD;strokeWidth=1.5;fontColor=#146257;fontFamily=Arial;fontSize=17;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="981" y="819" width="200" height="80" />
+        </mxCell>
+        <mxCell id="oleaf-3" value="leaf-3   ·   oob0&#10;172.29.99.13" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#E2F3F0;strokeColor=#95C8BD;strokeWidth=1.5;fontColor=#146257;fontFamily=Arial;fontSize=17;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="1202" y="819" width="200" height="80" />
+        </mxCell>
+        <mxCell id="oleaf-4" value="leaf-4   ·   oob0&#10;172.29.99.14" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#E2F3F0;strokeColor=#95C8BD;strokeWidth=1.5;fontColor=#146257;fontFamily=Arial;fontSize=17;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="1423" y="819" width="200" height="80" />
+        </mxCell>
+        <mxCell id="oobtext" value="ОТДЕЛЬНЫЙ МОСТ УПРАВЛЕНИЯ    /    6 × veth    /    VRF OOB    /    MTU 1500" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontColor=#007A72;fontFamily=Arial;fontSize=15;align=left;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="48" y="760" width="1550" height="42" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="02  •  VRF and VXLAN" id="p2">
+    <mxGraphModel page="1" pageScale="1" pageWidth="1680" pageHeight="960" grid="1" gridSize="10" background="#F5F8FB">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Сервисы   /   два независимых IP-пространства" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontColor=#132D45;fontFamily=Arial;fontSize=34;align=left;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="48" y="24" width="1280" height="52" />
+        </mxCell>
+        <mxCell id="subtitle" value="Одинаковые адреса 10.10.10.11 и шлюзы .1   /   отдельные таблицы маршрутизации и RT   /   VXLAN UDP 4789" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontColor=#50687B;fontFamily=Arial;fontSize=19;align=left;verticalAlign=middle;fontStyle=0;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="50" y="80" width="1490" height="30" />
+        </mxCell>
+        <mxCell id="number" value="02    EVPN" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#132D45;strokeColor=none;strokeWidth=1.5;fontColor=white;fontFamily=Arial;fontSize=17;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="1450" y="26" width="180" height="42" />
+        </mxCell>
+        <mxCell id="RED" value="VRF RED   /   table 1001   /   L3VNI 50001   /   RT 65000:50001" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#B2483B;strokeColor=#B2483B;strokeWidth=1.5;fontColor=white;fontFamily=Arial;fontSize=20;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="50" y="150" width="770" height="84" />
+        </mxCell>
+        <mxCell id="svc0-0" value="VLAN 110    /    10.10.10.0/24    /    L2VNI 10110&#10;srv-1   (10.10.10.11)     srv-2   (10.10.10.12)     srv-4   (10.10.10.14)" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FFF2EF;strokeColor=#B2483B;strokeWidth=1.5;fontColor=#B2483B;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="50" y="262" width="770" height="104" />
+        </mxCell>
+        <mxCell id="svc0-1" value="VLAN 120    /    10.10.20.0/24    /    L2VNI 10120&#10;srv-3   (10.10.20.13)" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FFF2EF;strokeColor=#B2483B;strokeWidth=1.5;fontColor=#B2483B;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="50" y="388" width="770" height="104" />
+        </mxCell>
+        <mxCell id="svc0-2" value="Border на leaf-4    /    198.51.100.0/30&#10;edge0  .1      ↔      outside  .2     /     Type-5 только в RED" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FFF2EF;strokeColor=#B2483B;strokeWidth=1.5;fontColor=#B2483B;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="50" y="514" width="770" height="104" />
+        </mxCell>
+        <mxCell id="ip0" value="Маршрут через L3VNI 50001&#10;srv-2  →  leaf-3  →  leaf-4  →  srv-3" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#E3EDF4;strokeColor=#D1DFEA;strokeWidth=1.5;fontColor=#132D45;fontFamily=Arial;fontSize=21;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="50" y="679" width="770" height="104" />
+        </mxCell>
+        <mxCell id="BLUE" value="VRF BLUE   /   table 1002   /   L3VNI 50002   /   RT 65000:50002" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#295EB2;strokeColor=#295EB2;strokeWidth=1.5;fontColor=white;fontFamily=Arial;fontSize=20;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="860" y="150" width="770" height="84" />
+        </mxCell>
+        <mxCell id="svc1-0" value="VLAN 210    /    10.10.10.0/24    /    L2VNI 10210&#10;srv-5   (10.10.10.11)     srv-6   (10.10.10.16)" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#EDF3FF;strokeColor=#295EB2;strokeWidth=1.5;fontColor=#295EB2;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="860" y="262" width="770" height="104" />
+        </mxCell>
+        <mxCell id="svc1-1" value="VLAN 220    /    10.10.20.0/24    /    local bridge&#10;srv-7   (10.10.20.17)" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#EDF3FF;strokeColor=#295EB2;strokeWidth=1.5;fontColor=#295EB2;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="860" y="388" width="770" height="104" />
+        </mxCell>
+        <mxCell id="svc1-2" value="VLAN 230    /    10.10.30.0/24    /    L2VNI 10230&#10;srv-8   (10.10.30.18)" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#EDF3FF;strokeColor=#295EB2;strokeWidth=1.5;fontColor=#295EB2;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="860" y="514" width="770" height="104" />
+        </mxCell>
+        <mxCell id="ip1" value="Маршрут через L3VNI 50002&#10;srv-5  →  leaf-1  →  leaf-4  →  srv-8" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#E3EDF4;strokeColor=#D1DFEA;strokeWidth=1.5;fontColor=#132D45;fontFamily=Arial;fontSize=21;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="860" y="679" width="770" height="104" />
+        </mxCell>
+        <mxCell id="foot" value="Одинаковый IP 10.10.10.11    /    RED  02:26:00:00:00:01     •     BLUE  02:26:00:00:00:05     /     импорт между VRF отсутствует" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#132D45;strokeColor=#132D45;strokeWidth=1.5;fontColor=white;fontFamily=Arial;fontSize=19;align=center;verticalAlign=middle;fontStyle=1;spacing=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="50" y="829" width="1580" height="72" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

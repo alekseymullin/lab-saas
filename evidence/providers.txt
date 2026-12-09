@@ -1,0 +1,45 @@
+leaf-1
+FRRouting 10.7.1_git (leaf-1) on Linux(6.12.118+deb13-amd64).
+Copyright 1996-2005 Kunihiro Ishiguro, et al.
+configured with:
+    '--prefix=/usr' '--sysconfdir=/etc' '--localstatedir=/var' '--sbindir=/usr/lib/frr' '--libdir=/usr/lib' '--enable-rpki' '--enable-vtysh' '--enable-multipath=64' '--enable-vty-group=frrvty' '--enable-user=frr' '--enable-group=frr' '--enable-pcre2posix' '--enable-scripting' 'CC=cc' 'CXX=c++'
+dataplane Incoming Queue from Zebra: 0, q_max: 15
+Zebra dataplane providers:
+  Kernel (1): in: 452, q: 0, q_max: 15, out: 452, q: 0, q_max: 15
+dataplane Outgoing Queue to Zebra: 0, q_max: 73
+ESI: 03:02:aa:00:00:00:01:00:00:01
+ Type: Local,Remote
+ Interface: bond1
+ State: up
+ Bridge port: yes
+ Ready for BGP: yes
+ VNI Count: 1
+ MAC Count: 2
+ DF status: df
+ DF preference: 500
+ Nexthop group: 536870913
+ VTEPs:
+     10.255.0.12 df_alg: preference df_pref: 100 nh: 268435458
+
+leaf-2
+FRRouting 10.7.1_git (leaf-2) on Linux(6.12.118+deb13-amd64).
+Copyright 1996-2005 Kunihiro Ishiguro, et al.
+configured with:
+    '--prefix=/usr' '--sysconfdir=/etc' '--localstatedir=/var' '--sbindir=/usr/lib/frr' '--libdir=/usr/lib' '--enable-rpki' '--enable-vtysh' '--enable-multipath=64' '--enable-vty-group=frrvty' '--enable-user=frr' '--enable-group=frr' '--enable-pcre2posix' '--enable-scripting' 'CC=cc' 'CXX=c++'
+dataplane Incoming Queue from Zebra: 0, q_max: 13
+Zebra dataplane providers:
+  Kernel (1): in: 597, q: 0, q_max: 13, out: 597, q: 0, q_max: 13
+dataplane Outgoing Queue to Zebra: 0, q_max: 58
+ESI: 03:02:aa:00:00:00:01:00:00:01
+ Type: Local,Remote
+ Interface: bond1
+ State: up
+ Bridge port: yes
+ Ready for BGP: yes
+ VNI Count: 1
+ MAC Count: 2
+ DF status: non-df
+ DF preference: 100
+ Nexthop group: 536870913
+ VTEPs:
+     10.255.0.11 df_alg: preference df_pref: 500 nh: 268435458

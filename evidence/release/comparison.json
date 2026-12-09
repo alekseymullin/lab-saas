@@ -1,0 +1,130 @@
+{
+  "baseline": "evidence/final/final.json",
+  "baseline_sha256": "b032f4cb82b5378a83de8d8c53a948e995b5638f84968683da3ee1268513e49e",
+  "release": "STOPPED",
+  "cycle_2": "NOT RUN",
+  "cycle_1": {
+    "cycle": 1,
+    "started": "2026-12-09T06:25:22+00:00",
+    "finished": "2026-12-09T06:30:28+00:00",
+    "json_sha256": "6e5b11a6a08b1a4111a1194f2fa5f5925b945f0e62cd8c0b6baea9b69ee519b2",
+    "log_sha256": "08d8ead2e813351497b77c99a99a5293a179b4fbea513933df6e515a177bfe42",
+    "runtime_sha256_file": "bd5e73ff998d7720483813c21d46e0d7bd5b35d264a3002ce3f1307b45fc4c5a",
+    "tests": 63,
+    "statuses": {
+      "PASS": 55,
+      "FAIL": 7,
+      "BLOCKED": 1
+    },
+    "changed_ids": {
+      "F04-2": [
+        "PASS",
+        "FAIL"
+      ]
+    },
+    "new_fail_or_blocked": [
+      "F04-2"
+    ],
+    "missing_ids": [],
+    "before": {
+      "clab-saas26-leaf-1": "0544cdb9d05b",
+      "clab-saas26-leaf-2": "a8c55efb2c9f",
+      "clab-saas26-leaf-3": "43d4bf8b00f4",
+      "clab-saas26-leaf-4": "7a54d0001cc1",
+      "clab-saas26-ops": "fc620fcdc1f5",
+      "clab-saas26-outside": "6fdfe1547c10",
+      "clab-saas26-spine-1": "5f947a8fdc3c",
+      "clab-saas26-spine-2": "1e397772daa7",
+      "clab-saas26-srv-1": "a83b185d9977",
+      "clab-saas26-srv-2": "366eba256adb",
+      "clab-saas26-srv-3": "7a21ad0624b2",
+      "clab-saas26-srv-4": "dbba5d7213eb",
+      "clab-saas26-srv-5": "4cf511e7ce6e",
+      "clab-saas26-srv-6": "f607ed494085",
+      "clab-saas26-srv-7": "1a2f68355e9f",
+      "clab-saas26-srv-8": "d6e4a8e9440f"
+    },
+    "after": {
+      "clab-saas26-leaf-1": "0750a2497447",
+      "clab-saas26-leaf-2": "ef0d29cee0c6",
+      "clab-saas26-leaf-3": "053689d4228b",
+      "clab-saas26-leaf-4": "ae7d4c018e9a",
+      "clab-saas26-ops": "1433a4cfb5a3",
+      "clab-saas26-outside": "06b5b1d343be",
+      "clab-saas26-spine-1": "acb6059d9cae",
+      "clab-saas26-spine-2": "030b4b5a7791",
+      "clab-saas26-srv-1": "d21f237cc193",
+      "clab-saas26-srv-2": "cc6ec082cef7",
+      "clab-saas26-srv-3": "c9c2c5bc4bbb",
+      "clab-saas26-srv-4": "680c2dd0995d",
+      "clab-saas26-srv-5": "0fdfb0c50867",
+      "clab-saas26-srv-6": "b3ef566045c3",
+      "clab-saas26-srv-7": "98bdda68c395",
+      "clab-saas26-srv-8": "de102f5e8b17"
+    },
+    "routers_ok": [
+      "leaf-1",
+      "leaf-2",
+      "leaf-3",
+      "leaf-4",
+      "spine-1",
+      "spine-2"
+    ],
+    "F05": "PASS",
+    "F04": {
+      "F04": [
+        {
+          "src": "srv-1",
+          "sent": 9555,
+          "loss": 0,
+          "duplicates": 0,
+          "rx_max_ms": 6.33
+        },
+        {
+          "src": "srv-2",
+          "sent": 9554,
+          "loss": 0,
+          "duplicates": 0,
+          "rx_max_ms": 7.1144
+        }
+      ],
+      "F04-2": [
+        {
+          "src": "srv-1",
+          "sent": 10065,
+          "loss": 1,
+          "duplicates": 0,
+          "rx_max_ms": 6.8728
+        },
+        {
+          "src": "srv-2",
+          "sent": 10066,
+          "loss": 0,
+          "duplicates": 0,
+          "rx_max_ms": 6.1891
+        }
+      ],
+      "F04-3": [
+        {
+          "src": "srv-1",
+          "sent": 10059,
+          "loss": 0,
+          "duplicates": 0,
+          "rx_max_ms": 6.3568
+        },
+        {
+          "src": "srv-2",
+          "sent": 10059,
+          "loss": 0,
+          "duplicates": 0,
+          "rx_max_ms": 7.1384
+        }
+      ]
+    },
+    "F04_totals": {
+      "sent": 59358,
+      "loss": 1,
+      "duplicates": 0
+    }
+  }
+}

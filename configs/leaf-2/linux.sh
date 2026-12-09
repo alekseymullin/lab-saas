@@ -1,0 +1,90 @@
+#!/bin/bash
+set -euo pipefail
+# Run inside this node's network namespace only.
+test "$(readlink /proc/self/ns/net)" != "$(readlink /proc/1/ns/net)"
+ip link set lo up
+sysctl -qw net.ipv4.conf.all.rp_filter=0 net.ipv4.conf.default.rp_filter=0
+sysctl -qw net.ipv4.fib_multipath_hash_policy=1
+sysctl -qw net.ipv4.ip_forward=1
+ip addr add 10.255.0.12/32 dev lo
+ip link add OOB type vrf table 1090
+ip link set OOB up
+ip route add table 1090 unreachable default metric 4278198272
+ip link set oob0 master OOB
+ip addr add 172.29.99.12/24 dev oob0
+ip link set oob0 up
+ip link set eth1 mtu 9216 up
+ip addr add 10.0.0.3/31 dev eth1
+ip link set eth2 mtu 9216 up
+ip addr add 10.0.0.11/31 dev eth2
+ip link add br0 type bridge vlan_filtering 1 vlan_default_pvid 0 stp_state 0 mcast_snooping 0
+ip link set br0 address 02:26:cc:00:00:0c mtu 9000 up
+ip link add RED type vrf table 1001
+ip link set RED up
+ip route add table 1001 unreachable default metric 4278198272
+ip link add vx50001 type vxlan id 50001 local 10.255.0.12 dstport 4789 nolearning tos inherit ttl 64
+ip link set vx50001 mtu 9000 addrgenmode none
+ip link set vx50001 master br0
+bridge vlan add dev vx50001 vid 901 pvid untagged
+bridge link set dev vx50001 learning off neigh_suppress off
+# Bypass the tunnel dst cache so each outer flow reaches the L4 FIB hash.
+tc qdisc add dev vx50001 clsact
+tc filter add dev vx50001 egress matchall action skbedit mark 0x100/0x100
+ip link set vx50001 up
+bridge vlan add vid 901 dev br0 self
+ip link add link br0 name vlan901 type vlan id 901
+ip link set vlan901 master RED
+ip link set vlan901 address 02:26:bb:00:01:0c mtu 9000 addrgenmode none
+ip link set vlan901 up
+# This SVI MAC belongs to this bridge. Never seed a remote or server MAC.
+bridge fdb replace 02:26:bb:00:01:0c dev br0 self local vlan 901
+ip link add BLUE type vrf table 1002
+ip link set BLUE up
+ip route add table 1002 unreachable default metric 4278198272
+ip link add vx50002 type vxlan id 50002 local 10.255.0.12 dstport 4789 nolearning tos inherit ttl 64
+ip link set vx50002 mtu 9000 addrgenmode none
+ip link set vx50002 master br0
+bridge vlan add dev vx50002 vid 902 pvid untagged
+bridge link set dev vx50002 learning off neigh_suppress off
+# Bypass the tunnel dst cache so each outer flow reaches the L4 FIB hash.
+tc qdisc add dev vx50002 clsact
+tc filter add dev vx50002 egress matchall action skbedit mark 0x100/0x100
+ip link set vx50002 up
+bridge vlan add vid 902 dev br0 self
+ip link add link br0 name vlan902 type vlan id 902
+ip link set vlan902 master BLUE
+ip link set vlan902 address 02:26:bb:00:02:0c mtu 9000 addrgenmode none
+ip link set vlan902 up
+# This SVI MAC belongs to this bridge. Never seed a remote or server MAC.
+bridge fdb replace 02:26:bb:00:02:0c dev br0 self local vlan 902
+ip link add vx10110 type vxlan id 10110 local 10.255.0.12 dstport 4789 nolearning tos inherit ttl 64
+ip link set vx10110 mtu 9000 addrgenmode none
+ip link set vx10110 master br0
+bridge vlan add dev vx10110 vid 110 pvid untagged
+bridge link set dev vx10110 learning off neigh_suppress on
+# Bypass the tunnel dst cache so each outer flow reaches the L4 FIB hash.
+tc qdisc add dev vx10110 clsact
+tc filter add dev vx10110 egress matchall action skbedit mark 0x100/0x100
+ip link set vx10110 up
+bridge vlan add vid 110 dev br0 self
+ip link add link br0 name vlan110 type vlan id 110
+ip link set vlan110 master RED
+ip link set vlan110 address 02:26:aa:00:00:6e mtu 9000 addrgenmode none
+ip link set vlan110 up
+# This SVI MAC belongs to this bridge. Never seed a remote or server MAC.
+bridge fdb replace 02:26:aa:00:00:6e dev br0 self local vlan 110
+ip address add 10.10.10.1/24 dev vlan110
+ip link add bond1 type bond mode 802.3ad miimon 100 lacp_rate fast min_links 1 xmit_hash_policy layer3+4
+ip link set bond1 address 02:26:ab:00:00:0c mtu 9000
+ip link set bond1 type bond ad_actor_system 02:aa:00:00:00:01
+ip link add reserve1 type veth peer name unused1
+ip link set reserve1 master bond1
+ip link set eth3 down
+ip link set eth3 mtu 9000 master bond1
+ip link set eth3 up
+ip link del reserve1
+ip link set bond1 up
+ip link set bond1 master br0
+bridge vlan add dev bond1 vid 110 pvid untagged
+ip link set bond1 up
+for f in /proc/sys/net/ipv4/conf/*/rp_filter; do echo 0 > "$f"; done

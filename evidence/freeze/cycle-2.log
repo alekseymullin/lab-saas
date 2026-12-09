@@ -1,0 +1,165 @@
+cycle=2
+2026-12-09T07:17:15+00:00
+runtime_before=94446776895c1268df21ad143e5f3c653a9d9e0da9a485f9e7052137b990224d
+instances_before
+clab-saas26-leaf-1 2fb38bc4c5dc
+clab-saas26-leaf-2 038215f598e0
+clab-saas26-leaf-3 18b9b802e22d
+clab-saas26-leaf-4 b668f01c24d2
+clab-saas26-ops b46c5dd9da52
+clab-saas26-outside da5f8a5f18e6
+clab-saas26-spine-1 3ce7ccb1e01d
+clab-saas26-spine-2 cfc7d71d2ecc
+clab-saas26-srv-1 b5943cb0178b
+clab-saas26-srv-2 12730de2e010
+clab-saas26-srv-3 a9ee1d5b7904
+clab-saas26-srv-4 40155a7ffefb
+clab-saas26-srv-5 3d42f403ab28
+clab-saas26-srv-6 b7d1320868c4
+clab-saas26-srv-7 8b942ae1fea0
+clab-saas26-srv-8 4aaa2da07edf
+destroy
+side
+02:17:16 INFO Removed container name=clab-saas26-srv-2
+02:17:16 INFO Removed container name=clab-saas26-spine-1
+02:17:16 INFO Removed container name=clab-saas26-srv-4
+02:17:16 INFO Removed container name=clab-saas26-srv-7
+02:17:16 INFO Removed container name=clab-saas26-srv-1
+02:17:16 INFO Removed container name=clab-saas26-srv-5
+02:17:16 INFO Removed container name=clab-saas26-spine-2
+02:17:16 INFO Removed container name=clab-saas26-leaf-1
+02:17:16 INFO Removed container name=clab-saas26-leaf-2
+02:17:16 INFO Removed container name=clab-saas26-ops
+02:17:16 INFO Removed container name=clab-saas26-leaf-4
+02:17:16 INFO Removed container name=clab-saas26-leaf-3
+02:17:16 INFO Removing host entries path=/etc/hosts
+02:17:16 INFO Removing SSH config path=/etc/ssh/ssh_config.d/clab-saas26.conf
+after_destroy_instances=0
+deploy
+             │ quay.io/frrouting/frr:10.7.1 │         │ N/A            │
+├─────────────────────┼──────────────────────────────┼─────────┼────────────────┤
+│ clab-saas26-srv-8   │ linux                        │ running │ N/A            │
+│                     │ quay.io/frrouting/frr:10.7.1 │         │ N/A            │
+╰─────────────────────┴──────────────────────────────┴─────────┴────────────────╯
+Network namespaces configured. Waiting for FRR.
+All 8 fabric eBGP and 8 iBGP EVPN sessions established
+spine-1 FRRouting 10.7.1_git (spine-1) on Linux(6.12.118+deb13-amd64).
+spine-2 FRRouting 10.7.1_git (spine-2) on Linux(6.12.118+deb13-amd64).
+leaf-1 FRRouting 10.7.1_git (leaf-1) on Linux(6.12.118+deb13-amd64).
+leaf-2 FRRouting 10.7.1_git (leaf-2) on Linux(6.12.118+deb13-amd64).
+leaf-3 FRRouting 10.7.1_git (leaf-3) on Linux(6.12.118+deb13-amd64).
+leaf-4 FRRouting 10.7.1_git (leaf-4) on Linux(6.12.118+deb13-amd64).
+instances_deployed
+clab-saas26-leaf-1 132d07bd6e38
+clab-saas26-leaf-2 0b56266c825e
+clab-saas26-leaf-3 1cc0084ceeb6
+clab-saas26-leaf-4 5539ddb7e942
+clab-saas26-ops d25eb25353b7
+clab-saas26-outside 9014b28f3b59
+clab-saas26-spine-1 49ab4a7d7182
+clab-saas26-spine-2 2c201c75b85c
+clab-saas26-srv-1 4ccc3c6e12da
+clab-saas26-srv-2 3f0fad995fd4
+clab-saas26-srv-3 c75ec0a2263c
+clab-saas26-srv-4 be976e6d5888
+clab-saas26-srv-5 9725d1665ea8
+clab-saas26-srv-6 9601b0e53be3
+clab-saas26-srv-7 f5c05a3ac1c6
+clab-saas26-srv-8 735de5bb1b13
+full_acceptance
+PASS       A01              16 containers, 26 link endpoint pairs, FRR on all routers
+PASS       A02              ipv4 unicast: exact peer sets, ASNs and Established at both ends
+PASS       A03              l2vpn evpn: exact peer sets, ASNs and Established at both ends
+PASS       A04              VTEP loopbacks from all other routers
+PASS       A05              BGP multipath and Linux ECMP for all 12 ordered VTEP pairs
+PASS       A06              DF IPv4 9216 on all eight /31s
+PASS       A07              128 UDP flows, matched leaf uplinks and spine ingress, outer source ports
+PASS       B01              All gateway IPs, local SVI MAC, server ARP and VRF bindings
+PASS       B02              L2 stretch RED and BLUE
+PASS       B03              Intra-tenant routed paths
+PASS       B04              Border RED in both directions
+PASS       B05              IPv4 9000 DF over L2VNI and L3VNI
+PASS       B06              Cross-tenant and BLUE to outside negative controls
+PASS       B07              Identical 10.10.10.11 resolves to different MACs. Separate FIBs
+PASS       B08              srv-2 to srv-3 and return, VNI 50001, inner DMAC and TTL
+PASS       B09              srv-5 to srv-8 and return, VNI 50002, inner DMAC and TTL
+PASS       B10              srv-2 to srv-4 and return, VNI 10110, inner DMAC and TTL
+PASS       B11              RED Type-5 /30, no host Type-2, fibmatch and border packet path
+PASS       EV2-10110        Type-2, RD 10.255.0.13:10110, RT, VTEP next-hop from both RRs
+PASS       EV3-10110        Type-3, RD 10.255.0.13:10110, RT, VTEP next-hop from both RRs
+PASS       EV5-50001        Type-5, RD 10.255.0.14:50001, RT, VTEP next-hop from both RRs
+PASS       EV5-50002        Type-5, RD 10.255.0.14:50002, RT, VTEP next-hop from both RRs
+PASS       EV-MAP           Active VNI/VRF/VID maps and L3 SVI on all leaves
+PASS       MH01             Both actor and partner synchronized, collecting and distributing
+PASS       LACP1            srv-1 LACPDU both directions, unique PE ports
+PASS       MH02             ESI, ready state and exactly one preferred DF
+PASS       MH03             Type-1 per ES/EVI and Type-4 from both PEs
+PASS       MH04             Type-2 with ESI, MAC NHG and return FDB before generating known traffic
+PASS       MH05             Real server IPs, 96 UDP tuples each way, both ports
+PASS       MH-A             Single Type-2 origin, two A-D origins, both paths deliver, export restored
+FAIL       MH06             Fresh source MAC, cold then dynamically learned with Type-2
+PASS       MH-W             Dynamically learned warm MAC, 96 tuples via both PEs
+FAIL       BUM-broadcast    No duplicate broadcast to the ES
+FAIL       BUM-multicast    No duplicate multicast to the ES
+FAIL       BUM-unknown      No duplicate unknown to the ES
+FAIL       MH07             Split horizon, no reflected frame on the ES
+PASS       MC01             Shared system ID and both aggregating members
+PASS       LACP7            srv-7 LACPDU both directions, unique PE ports
+PASS       MC02             Peer link: both heartbeat and member routes in SYNC
+PASS       MC03             ARP mirror and peer reinjection delta in at least one measured direction
+PASS       MC04             Both ports actually forward in both directions, 4x64 UDP
+BLOCKED    MC05             Full MLAG, arbitrary FDB and LACP state synchronization
+PASS       OOB1             OOB-VRF and ops, bidirectional on six routers
+PASS       OOB2             No tenant to OOB or OOB to tenant route
+PASS       OOB5             OOB-bound TCP from ops only, RED and BLUE denied
+PASS       Q01              PCP and DSCP on access, same uplink, VXLAN inherits DSCP, no server shaping
+PASS       Q02              Fabric flower/class/pfifo deltas, sequence loss and one-way kernel RX timing
+PASS       Q03              Equal 4 Mbit/s guarantees, 20 Mbit/s cap, advantage reverses with prio only
+Maintenance 1
+All 8 fabric eBGP and 8 iBGP EVPN sessions established
+PASS       F04              EVPN export withdrawal and coordinated srv-1 bond drain, isolation and return, 3 ms UDP, zero loss or duplicates
+PASS       OOB4             OOB TCP and ICMP during leaf-2 isolation, tenant controls
+Maintenance 2
+All 8 fabric eBGP and 8 iBGP EVPN sessions established
+PASS       F04-2            EVPN export withdrawal and coordinated srv-1 bond drain, isolation and return, 3 ms UDP, zero loss or duplicates
+PASS       OOB4-2           OOB TCP and ICMP during leaf-2 isolation, tenant controls
+Maintenance 3
+All 8 fabric eBGP and 8 iBGP EVPN sessions established
+PASS       F04-3            EVPN export withdrawal and coordinated srv-1 bond drain, isolation and return, 3 ms UDP, zero loss or duplicates
+PASS       OOB4-3           OOB TCP and ICMP during leaf-2 isolation, tenant controls
+Injecting F01
+All 8 fabric eBGP and 8 iBGP EVPN sessions established
+PASS       F01              All spine-1 fabric ports down
+PASS       OOB3             OOB with all four spine-1 data links down
+Injecting F02
+All 8 fabric eBGP and 8 iBGP EVPN sessions established
+PASS       F02              One leaf-3 to spine-1 link down
+Injecting F03
+All 8 fabric eBGP and 8 iBGP EVPN sessions established
+PASS       F03              ES member loss, EAD withdrawal, FDB and recovery
+Injecting MC06
+All 8 fabric eBGP and 8 iBGP EVPN sessions established
+PASS       MC06             srv-7 member loss and status withdrawal
+Injecting MC07
+All 8 fabric eBGP and 8 iBGP EVPN sessions established
+PASS       MC07             Peer-link loss, secondary must fence itself
+Injecting MC08
+All 8 fabric eBGP and 8 iBGP EVPN sessions established
+PASS       MC08             Secondary peer isolated from fabric, client and primary
+Injecting MC09
+All 8 fabric eBGP and 8 iBGP EVPN sessions established
+FAIL       MC09             Primary peer isolated from fabric, client and secondary
+All 8 fabric eBGP and 8 iBGP EVPN sessions established
+PASS       F05              Sessions, LACP and services restored
+runs/freeze-f04-20261209/cycle-2.json
+verify_exit=1
+post_status
+spine-1 BGP OK
+spine-2 BGP OK
+leaf-1 BGP OK
+leaf-2 BGP OK
+leaf-3 BGP OK
+leaf-4 BGP OK
+runtime_after=94446776895c1268df21ad143e5f3c653a9d9e0da9a485f9e7052137b990224d
+bfd82e0fd7f9fdc5eb726a73892a9919fd2c041d6ec28ded36d9a424ed953865  runs/freeze-f04-20261209/cycle-2.json
+2026-12-09T07:22:46+00:00

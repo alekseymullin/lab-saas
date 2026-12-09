@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="960" viewBox="0 0 1680 960">
+  <rect width="100%" height="100%" fill="#F5F8FB" />
+  <text font-size="34" font-family="Arial, sans-serif" font-weight="700" fill="#132D45" text-anchor="start" x="48" y="61.9">Сервисы   /   два независимых IP-пространства</text>
+  <text font-size="19" font-family="Arial, sans-serif" font-weight="400" fill="#50687B" text-anchor="start" x="50" y="101.65">Одинаковые адреса 10.10.10.11 и шлюзы .1   /   отдельные таблицы маршрутизации и RT   /   VXLAN UDP 4789</text>
+  <rect stroke-width="1.5" x="1450" y="26" width="180" height="42" rx="10" stroke="none" fill="#132D45" />
+  <text font-size="17" font-family="Arial, sans-serif" font-weight="700" fill="white" text-anchor="middle" x="1540.0" y="52.95">02    EVPN</text>
+  <rect stroke-width="1.5" x="50" y="150" width="770" height="84" rx="10" stroke="#B2483B" fill="#B2483B" />
+  <text font-size="20" font-family="Arial, sans-serif" font-weight="700" fill="white" text-anchor="middle" x="435.0" y="199.0">VRF RED   /   table 1001   /   L3VNI 50001   /   RT 65000:50001</text>
+  <rect stroke-width="1.5" x="50" y="262" width="770" height="104" rx="10" stroke="#B2483B" fill="#FFF2EF" />
+  <text font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#B2483B" text-anchor="middle" x="435.0" y="308.15000000000003">VLAN 110    /    10.10.10.0/24    /    L2VNI 10110</text>
+  <text font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#B2483B" text-anchor="middle" x="435.0" y="332.45">srv-1   (10.10.10.11)     srv-2   (10.10.10.12)     srv-4   (10.10.10.14)</text>
+  <rect stroke-width="1.5" x="50" y="388" width="770" height="104" rx="10" stroke="#B2483B" fill="#FFF2EF" />
+  <text font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#B2483B" text-anchor="middle" x="435.0" y="434.15000000000003">VLAN 120    /    10.10.20.0/24    /    L2VNI 10120</text>
+  <text font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#B2483B" text-anchor="middle" x="435.0" y="458.45">srv-3   (10.10.20.13)</text>
+  <rect stroke-width="1.5" x="50" y="514" width="770" height="104" rx="10" stroke="#B2483B" fill="#FFF2EF" />
+  <text font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#B2483B" text-anchor="middle" x="435.0" y="560.15">Border на leaf-4    /    198.51.100.0/30</text>
+  <text font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#B2483B" text-anchor="middle" x="435.0" y="584.4499999999999">edge0  .1      ↔      outside  .2     /     Type-5 только в RED</text>
+  <rect stroke-width="1.5" x="50" y="679" width="770" height="104" rx="10" stroke="#D1DFEA" fill="#E3EDF4" />
+  <text font-size="21" font-family="Arial, sans-serif" font-weight="700" fill="#132D45" text-anchor="middle" x="435.0" y="724.1750000000001">Маршрут через L3VNI 50001</text>
+  <text font-size="21" font-family="Arial, sans-serif" font-weight="700" fill="#132D45" text-anchor="middle" x="435.0" y="752.525">srv-2  →  leaf-3  →  leaf-4  →  srv-3</text>
+  <rect stroke-width="1.5" x="860" y="150" width="770" height="84" rx="10" stroke="#295EB2" fill="#295EB2" />
+  <text font-size="20" font-family="Arial, sans-serif" font-weight="700" fill="white" text-anchor="middle" x="1245.0" y="199.0">VRF BLUE   /   table 1002   /   L3VNI 50002   /   RT 65000:50002</text>
+  <rect stroke-width="1.5" x="860" y="262" width="770" height="104" rx="10" stroke="#295EB2" fill="#EDF3FF" />
+  <text font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#295EB2" text-anchor="middle" x="1245.0" y="308.15000000000003">VLAN 210    /    10.10.10.0/24    /    L2VNI 10210</text>
+  <text font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#295EB2" text-anchor="middle" x="1245.0" y="332.45">srv-5   (10.10.10.11)     srv-6   (10.10.10.16)</text>
+  <rect stroke-width="1.5" x="860" y="388" width="770" height="104" rx="10" stroke="#295EB2" fill="#EDF3FF" />
+  <text font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#295EB2" text-anchor="middle" x="1245.0" y="434.15000000000003">VLAN 220    /    10.10.20.0/24    /    local bridge</text>
+  <text font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#295EB2" text-anchor="middle" x="1245.0" y="458.45">srv-7   (10.10.20.17)</text>
+  <rect stroke-width="1.5" x="860" y="514" width="770" height="104" rx="10" stroke="#295EB2" fill="#EDF3FF" />
+  <text font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#295EB2" text-anchor="middle" x="1245.0" y="560.15">VLAN 230    /    10.10.30.0/24    /    L2VNI 10230</text>
+  <text font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#295EB2" text-anchor="middle" x="1245.0" y="584.4499999999999">srv-8   (10.10.30.18)</text>
+  <rect stroke-width="1.5" x="860" y="679" width="770" height="104" rx="10" stroke="#D1DFEA" fill="#E3EDF4" />
+  <text font-size="21" font-family="Arial, sans-serif" font-weight="700" fill="#132D45" text-anchor="middle" x="1245.0" y="724.1750000000001">Маршрут через L3VNI 50002</text>
+  <text font-size="21" font-family="Arial, sans-serif" font-weight="700" fill="#132D45" text-anchor="middle" x="1245.0" y="752.525">srv-5  →  leaf-1  →  leaf-4  →  srv-8</text>
+  <rect stroke-width="1.5" x="50" y="829" width="1580" height="72" rx="10" stroke="#132D45" fill="#132D45" />
+  <text font-size="19" font-family="Arial, sans-serif" font-weight="700" fill="white" text-anchor="middle" x="840.0" y="871.65">Одинаковый IP 10.10.10.11    /    RED  02:26:00:00:00:01     •     BLUE  02:26:00:00:00:05     /     импорт между VRF отсутствует</text>
+</svg>

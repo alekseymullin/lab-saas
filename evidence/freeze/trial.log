@@ -1,0 +1,25 @@
+2026-12-09T07:08:55+00:00
+Maintenance 1
+All 8 fabric eBGP and 8 iBGP EVPN sessions established
+PASS       F04              EVPN export withdrawal and coordinated srv-1 bond drain, isolation and return, 3 ms UDP, zero loss or duplicates
+PASS       OOB4             OOB TCP and ICMP during leaf-2 isolation, tenant controls
+Maintenance 2
+All 8 fabric eBGP and 8 iBGP EVPN sessions established
+PASS       F04-2            EVPN export withdrawal and coordinated srv-1 bond drain, isolation and return, 3 ms UDP, zero loss or duplicates
+PASS       OOB4-2           OOB TCP and ICMP during leaf-2 isolation, tenant controls
+Maintenance 3
+All 8 fabric eBGP and 8 iBGP EVPN sessions established
+PASS       F04-3            EVPN export withdrawal and coordinated srv-1 bond drain, isolation and return, 3 ms UDP, zero loss or duplicates
+PASS       OOB4-3           OOB TCP and ICMP during leaf-2 isolation, tenant controls
+All 8 fabric eBGP and 8 iBGP EVPN sessions established
+PASS       F05              Sessions, LACP and services restored
+runs/freeze-f04-20261209/trial.json
+verify_exit=0
+spine-1 BGP OK
+spine-2 BGP OK
+leaf-1 BGP OK
+leaf-2 BGP OK
+leaf-3 BGP OK
+leaf-4 BGP OK
+1e2d2601a260adc242abab5222a493f6d8bc8aab3cdd201e019e8a9aa433662c  runs/freeze-f04-20261209/trial.json
+2026-12-09T07:10:35+00:00

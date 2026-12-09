@@ -1,0 +1,11 @@
+2026/12/08 17:03:56 BGP: [N9HHH-F8H1M] %ADJCHANGE: neighbor 10.255.0.1(spine-1) in vrf default Up
+2026/12/08 17:03:56 BGP: [N9HHH-F8H1M] %ADJCHANGE: neighbor 10.255.0.2(spine-2) in vrf default Up
+2026/12/08 17:05:29 BGP: [HZN6M-XRM1G] %NOTIFICATION: received from neighbor 10.255.0.1 4/0 (Hold Timer Expired) 0 bytes
+2026/12/08 17:05:29 BGP: [PXVXG-TFNNT] %ADJCHANGE: neighbor 10.255.0.1(spine-1) in vrf default Down BGP Notification received
+2026/12/08 17:05:29 BGP: [HZN6M-XRM1G] %NOTIFICATION: received from neighbor 10.255.0.2 4/0 (Hold Timer Expired) 0 bytes
+2026/12/08 17:05:29 BGP: [PXVXG-TFNNT] %ADJCHANGE: neighbor 10.255.0.2(spine-2) in vrf default Down BGP Notification received
+2026/12/08 17:05:30 BGP: [N9HHH-F8H1M] %ADJCHANGE: neighbor 10.255.0.1(spine-1) in vrf default Up
+2026/12/08 17:05:30 BGP: [N9HHH-F8H1M] %ADJCHANGE: neighbor 10.255.0.2(spine-2) in vrf default Up
+2026/12/08 17:06:09 BGP: [HZN6M-XRM1G] %NOTIFICATION: sent to neighbor 10.255.0.1 4/0 (Hold Timer Expired) 0 bytes
+2026/12/08 17:06:09 BGP: [PXVXG-TFNNT] %ADJCHANGE: neighbor 10.255.0.1(spine-1) in vrf default Down BGP Notification send
+2026/12/08 17:06:14 BGP: [N9HHH-F8H1M] %ADJCHANGE: neighbor 10.255.0.1(spine-1) in vrf default Up

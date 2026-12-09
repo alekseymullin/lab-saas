@@ -1,0 +1,1323 @@
+{
+  "utc": "2026-12-08T12:14:34+00:00",
+  "kernel": "6.12.118+deb13-amd64",
+  "frr": "FRRouting 10.7.1_git (leaf-1) on Linux(6.12.118+deb13-amd64).",
+  "ecmp": {
+    "policy": {
+      "spine-1": 0,
+      "spine-2": 0,
+      "leaf-1": 0,
+      "leaf-2": 0,
+      "leaf-3": 0,
+      "leaf-4": 0
+    },
+    "src": "10.10.10.12",
+    "dst": "10.10.20.13",
+    "vni": 50001,
+    "sport_base": 32000,
+    "dport": 49200,
+    "seq_outer_sport": {
+      "leaf-3/eth1": [],
+      "leaf-3/eth2": [
+        [
+          0,
+          45921
+        ],
+        [
+          1,
+          53937
+        ],
+        [
+          2,
+          35389
+        ],
+        [
+          3,
+          52122
+        ],
+        [
+          4,
+          38608
+        ],
+        [
+          5,
+          51353
+        ],
+        [
+          6,
+          41544
+        ],
+        [
+          7,
+          42730
+        ],
+        [
+          8,
+          60376
+        ],
+        [
+          9,
+          60143
+        ],
+        [
+          10,
+          59374
+        ],
+        [
+          11,
+          43501
+        ],
+        [
+          12,
+          42914
+        ],
+        [
+          13,
+          33494
+        ],
+        [
+          14,
+          41380
+        ],
+        [
+          15,
+          51176
+        ],
+        [
+          16,
+          46191
+        ],
+        [
+          17,
+          40020
+        ],
+        [
+          18,
+          46959
+        ],
+        [
+          19,
+          51565
+        ],
+        [
+          20,
+          39614
+        ],
+        [
+          21,
+          55631
+        ],
+        [
+          22,
+          58554
+        ],
+        [
+          23,
+          34168
+        ],
+        [
+          24,
+          39014
+        ],
+        [
+          25,
+          47636
+        ],
+        [
+          26,
+          44737
+        ],
+        [
+          27,
+          47694
+        ],
+        [
+          28,
+          43395
+        ],
+        [
+          29,
+          39936
+        ],
+        [
+          30,
+          53879
+        ],
+        [
+          31,
+          56385
+        ],
+        [
+          32,
+          48533
+        ],
+        [
+          33,
+          49258
+        ],
+        [
+          34,
+          58395
+        ],
+        [
+          35,
+          49039
+        ],
+        [
+          36,
+          46989
+        ],
+        [
+          37,
+          39670
+        ],
+        [
+          38,
+          53773
+        ],
+        [
+          39,
+          56674
+        ],
+        [
+          40,
+          42560
+        ],
+        [
+          41,
+          58224
+        ],
+        [
+          42,
+          56653
+        ],
+        [
+          43,
+          54606
+        ],
+        [
+          44,
+          33793
+        ],
+        [
+          45,
+          55133
+        ],
+        [
+          46,
+          39228
+        ],
+        [
+          47,
+          53321
+        ],
+        [
+          48,
+          59431
+        ],
+        [
+          49,
+          42293
+        ],
+        [
+          50,
+          56195
+        ],
+        [
+          51,
+          49657
+        ],
+        [
+          52,
+          36790
+        ],
+        [
+          53,
+          58708
+        ],
+        [
+          54,
+          59019
+        ],
+        [
+          55,
+          48706
+        ],
+        [
+          56,
+          54355
+        ],
+        [
+          57,
+          38367
+        ],
+        [
+          58,
+          39954
+        ],
+        [
+          59,
+          41982
+        ],
+        [
+          60,
+          34120
+        ],
+        [
+          61,
+          35976
+        ],
+        [
+          62,
+          53988
+        ],
+        [
+          63,
+          59310
+        ],
+        [
+          64,
+          42192
+        ],
+        [
+          65,
+          48367
+        ],
+        [
+          66,
+          52868
+        ],
+        [
+          67,
+          36065
+        ],
+        [
+          68,
+          51400
+        ],
+        [
+          69,
+          36219
+        ],
+        [
+          70,
+          50898
+        ],
+        [
+          71,
+          41584
+        ],
+        [
+          72,
+          38883
+        ],
+        [
+          73,
+          59204
+        ],
+        [
+          74,
+          35280
+        ],
+        [
+          75,
+          34469
+        ],
+        [
+          76,
+          57255
+        ],
+        [
+          77,
+          47117
+        ],
+        [
+          78,
+          49152
+        ],
+        [
+          79,
+          34765
+        ],
+        [
+          80,
+          56414
+        ],
+        [
+          81,
+          45900
+        ],
+        [
+          82,
+          47608
+        ],
+        [
+          83,
+          47029
+        ],
+        [
+          84,
+          59785
+        ],
+        [
+          85,
+          36981
+        ],
+        [
+          86,
+          44540
+        ],
+        [
+          87,
+          44472
+        ],
+        [
+          88,
+          39513
+        ],
+        [
+          89,
+          60415
+        ],
+        [
+          90,
+          47621
+        ],
+        [
+          91,
+          37167
+        ],
+        [
+          92,
+          34320
+        ],
+        [
+          93,
+          42306
+        ],
+        [
+          94,
+          54165
+        ],
+        [
+          95,
+          44580
+        ],
+        [
+          96,
+          58578
+        ],
+        [
+          97,
+          53333
+        ],
+        [
+          98,
+          55655
+        ],
+        [
+          99,
+          47163
+        ],
+        [
+          100,
+          48973
+        ],
+        [
+          101,
+          39889
+        ],
+        [
+          102,
+          49382
+        ],
+        [
+          103,
+          55775
+        ],
+        [
+          104,
+          35300
+        ],
+        [
+          105,
+          44418
+        ],
+        [
+          106,
+          56642
+        ],
+        [
+          107,
+          33012
+        ],
+        [
+          108,
+          47896
+        ],
+        [
+          109,
+          50174
+        ],
+        [
+          110,
+          43781
+        ],
+        [
+          111,
+          44342
+        ],
+        [
+          112,
+          57343
+        ],
+        [
+          113,
+          36181
+        ],
+        [
+          114,
+          45784
+        ],
+        [
+          115,
+          42869
+        ],
+        [
+          116,
+          58481
+        ],
+        [
+          117,
+          33123
+        ],
+        [
+          118,
+          45017
+        ],
+        [
+          119,
+          50149
+        ],
+        [
+          120,
+          42895
+        ],
+        [
+          121,
+          59063
+        ],
+        [
+          122,
+          40048
+        ],
+        [
+          123,
+          39799
+        ],
+        [
+          124,
+          34153
+        ],
+        [
+          125,
+          58104
+        ],
+        [
+          126,
+          48253
+        ],
+        [
+          127,
+          47667
+        ]
+      ],
+      "spine-1/eth3": [],
+      "spine-2/eth3": [
+        [
+          0,
+          45921
+        ],
+        [
+          1,
+          53937
+        ],
+        [
+          2,
+          35389
+        ],
+        [
+          3,
+          52122
+        ],
+        [
+          4,
+          38608
+        ],
+        [
+          5,
+          51353
+        ],
+        [
+          6,
+          41544
+        ],
+        [
+          7,
+          42730
+        ],
+        [
+          8,
+          60376
+        ],
+        [
+          9,
+          60143
+        ],
+        [
+          10,
+          59374
+        ],
+        [
+          11,
+          43501
+        ],
+        [
+          12,
+          42914
+        ],
+        [
+          13,
+          33494
+        ],
+        [
+          14,
+          41380
+        ],
+        [
+          15,
+          51176
+        ],
+        [
+          16,
+          46191
+        ],
+        [
+          17,
+          40020
+        ],
+        [
+          18,
+          46959
+        ],
+        [
+          19,
+          51565
+        ],
+        [
+          20,
+          39614
+        ],
+        [
+          21,
+          55631
+        ],
+        [
+          22,
+          58554
+        ],
+        [
+          23,
+          34168
+        ],
+        [
+          24,
+          39014
+        ],
+        [
+          25,
+          47636
+        ],
+        [
+          26,
+          44737
+        ],
+        [
+          27,
+          47694
+        ],
+        [
+          28,
+          43395
+        ],
+        [
+          29,
+          39936
+        ],
+        [
+          30,
+          53879
+        ],
+        [
+          31,
+          56385
+        ],
+        [
+          32,
+          48533
+        ],
+        [
+          33,
+          49258
+        ],
+        [
+          34,
+          58395
+        ],
+        [
+          35,
+          49039
+        ],
+        [
+          36,
+          46989
+        ],
+        [
+          37,
+          39670
+        ],
+        [
+          38,
+          53773
+        ],
+        [
+          39,
+          56674
+        ],
+        [
+          40,
+          42560
+        ],
+        [
+          41,
+          58224
+        ],
+        [
+          42,
+          56653
+        ],
+        [
+          43,
+          54606
+        ],
+        [
+          44,
+          33793
+        ],
+        [
+          45,
+          55133
+        ],
+        [
+          46,
+          39228
+        ],
+        [
+          47,
+          53321
+        ],
+        [
+          48,
+          59431
+        ],
+        [
+          49,
+          42293
+        ],
+        [
+          50,
+          56195
+        ],
+        [
+          51,
+          49657
+        ],
+        [
+          52,
+          36790
+        ],
+        [
+          53,
+          58708
+        ],
+        [
+          54,
+          59019
+        ],
+        [
+          55,
+          48706
+        ],
+        [
+          56,
+          54355
+        ],
+        [
+          57,
+          38367
+        ],
+        [
+          58,
+          39954
+        ],
+        [
+          59,
+          41982
+        ],
+        [
+          60,
+          34120
+        ],
+        [
+          61,
+          35976
+        ],
+        [
+          62,
+          53988
+        ],
+        [
+          63,
+          59310
+        ],
+        [
+          64,
+          42192
+        ],
+        [
+          65,
+          48367
+        ],
+        [
+          66,
+          52868
+        ],
+        [
+          67,
+          36065
+        ],
+        [
+          68,
+          51400
+        ],
+        [
+          69,
+          36219
+        ],
+        [
+          70,
+          50898
+        ],
+        [
+          71,
+          41584
+        ],
+        [
+          72,
+          38883
+        ],
+        [
+          73,
+          59204
+        ],
+        [
+          74,
+          35280
+        ],
+        [
+          75,
+          34469
+        ],
+        [
+          76,
+          57255
+        ],
+        [
+          77,
+          47117
+        ],
+        [
+          78,
+          49152
+        ],
+        [
+          79,
+          34765
+        ],
+        [
+          80,
+          56414
+        ],
+        [
+          81,
+          45900
+        ],
+        [
+          82,
+          47608
+        ],
+        [
+          83,
+          47029
+        ],
+        [
+          84,
+          59785
+        ],
+        [
+          85,
+          36981
+        ],
+        [
+          86,
+          44540
+        ],
+        [
+          87,
+          44472
+        ],
+        [
+          88,
+          39513
+        ],
+        [
+          89,
+          60415
+        ],
+        [
+          90,
+          47621
+        ],
+        [
+          91,
+          37167
+        ],
+        [
+          92,
+          34320
+        ],
+        [
+          93,
+          42306
+        ],
+        [
+          94,
+          54165
+        ],
+        [
+          95,
+          44580
+        ],
+        [
+          96,
+          58578
+        ],
+        [
+          97,
+          53333
+        ],
+        [
+          98,
+          55655
+        ],
+        [
+          99,
+          47163
+        ],
+        [
+          100,
+          48973
+        ],
+        [
+          101,
+          39889
+        ],
+        [
+          102,
+          49382
+        ],
+        [
+          103,
+          55775
+        ],
+        [
+          104,
+          35300
+        ],
+        [
+          105,
+          44418
+        ],
+        [
+          106,
+          56642
+        ],
+        [
+          107,
+          33012
+        ],
+        [
+          108,
+          47896
+        ],
+        [
+          109,
+          50174
+        ],
+        [
+          110,
+          43781
+        ],
+        [
+          111,
+          44342
+        ],
+        [
+          112,
+          57343
+        ],
+        [
+          113,
+          36181
+        ],
+        [
+          114,
+          45784
+        ],
+        [
+          115,
+          42869
+        ],
+        [
+          116,
+          58481
+        ],
+        [
+          117,
+          33123
+        ],
+        [
+          118,
+          45017
+        ],
+        [
+          119,
+          50149
+        ],
+        [
+          120,
+          42895
+        ],
+        [
+          121,
+          59063
+        ],
+        [
+          122,
+          40048
+        ],
+        [
+          123,
+          39799
+        ],
+        [
+          124,
+          34153
+        ],
+        [
+          125,
+          58104
+        ],
+        [
+          126,
+          48253
+        ],
+        [
+          127,
+          47667
+        ]
+      ]
+    },
+    "distribution": [
+      0,
+      128
+    ],
+    "outer_ports": 128,
+    "paired": true,
+    "wire": {
+      "sent": 128,
+      "rx": 128,
+      "unique": 128,
+      "missing": 0,
+      "duplicates": 0,
+      "missing_sample": [],
+      "duplicate_sample": []
+    },
+    "application": {
+      "sent": 128,
+      "rx": 128,
+      "unique": 128,
+      "missing": 0,
+      "duplicates": 0,
+      "missing_sample": [],
+      "duplicate_sample": []
+    },
+    "drops": {
+      "leaf-3/eth1": 0,
+      "leaf-3/eth2": 0,
+      "spine-1/eth3": 0,
+      "spine-2/eth3": 0,
+      "srv-3:49200": 0
+    }
+  },
+  "lacp": {
+    "srv-1": {
+      "valid": false,
+      "packets": {
+        "eth1": {
+          "server": {
+            "actor": {
+              "system_priority": 65535,
+              "system": "02:26:00:00:00:01",
+              "key": 15,
+              "port_priority": 255,
+              "number": 1,
+              "state": 63,
+              "sync": true,
+              "collecting": true,
+              "distributing": true
+            },
+            "partner": {
+              "system_priority": 65535,
+              "system": "02:aa:00:00:00:01",
+              "key": 15,
+              "port_priority": 255,
+              "number": 1,
+              "state": 63,
+              "sync": true,
+              "collecting": true,
+              "distributing": true
+            },
+            "frame_hex": "0180c2000002aac1abf03616880901010114ffff022600000001000f00ff00013f0000000214ffff02aa00000001000f00ff00013f0000000310000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "pe": {
+            "actor": {
+              "system_priority": 65535,
+              "system": "02:aa:00:00:00:01",
+              "key": 15,
+              "port_priority": 255,
+              "number": 1,
+              "state": 63,
+              "sync": true,
+              "collecting": true,
+              "distributing": true
+            },
+            "partner": {
+              "system_priority": 65535,
+              "system": "02:26:00:00:00:01",
+              "key": 15,
+              "port_priority": 255,
+              "number": 1,
+              "state": 63,
+              "sync": true,
+              "collecting": true,
+              "distributing": true
+            },
+            "frame_hex": "0180c2000002aac1abfac9dd880901010114ffff02aa00000001000f00ff00013f0000000214ffff022600000001000f00ff00013f0000000310000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          }
+        },
+        "eth2": {
+          "server": {
+            "actor": {
+              "system_priority": 65535,
+              "system": "02:26:00:00:00:01",
+              "key": 15,
+              "port_priority": 255,
+              "number": 2,
+              "state": 63,
+              "sync": true,
+              "collecting": true,
+              "distributing": true
+            },
+            "partner": {
+              "system_priority": 65535,
+              "system": "02:aa:00:00:00:01",
+              "key": 15,
+              "port_priority": 255,
+              "number": 1,
+              "state": 63,
+              "sync": true,
+              "collecting": true,
+              "distributing": true
+            },
+            "frame_hex": "0180c2000002aac1aba77ba5880901010114ffff022600000001000f00ff00023f0000000214ffff02aa00000001000f00ff00013f0000000310000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "pe": {
+            "actor": {
+              "system_priority": 65535,
+              "system": "02:aa:00:00:00:01",
+              "key": 15,
+              "port_priority": 255,
+              "number": 1,
+              "state": 63,
+              "sync": true,
+              "collecting": true,
+              "distributing": true
+            },
+            "partner": {
+              "system_priority": 65535,
+              "system": "02:26:00:00:00:01",
+              "key": 15,
+              "port_priority": 255,
+              "number": 2,
+              "state": 63,
+              "sync": true,
+              "collecting": true,
+              "distributing": true
+            },
+            "frame_hex": "0180c2000002aac1ab30dd9a880901010114ffff02aa00000001000f00ff00013f0000000214ffff022600000001000f00ff00023f0000000310000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          }
+        }
+      },
+      "aggregator_ids": [
+        "1",
+        "1",
+        "1"
+      ],
+      "bond": "Ethernet Channel Bonding Driver: v6.12.118+deb13-amd64\n\nBonding Mode: IEEE 802.3ad Dynamic link aggregation\nTransmit Hash Policy: layer3+4 (1)\nMII Status: up\nMII Polling Interval (ms): 100\nUp Delay (ms): 0\nDown Delay (ms): 0\nPeer Notification Delay (ms): 0\n\n802.3ad info\nLACP active: on\nLACP rate: fast\nMin links: 1\nAggregator selection policy (ad_select): stable\nSystem priority: 65535\nSystem MAC address: 02:26:00:00:00:01\nActive Aggregator Info:\n\tAggregator ID: 1\n\tNumber of ports: 2\n\tActor Key: 15\n\tPartner Key: 15\n\tPartner Mac Address: 02:aa:00:00:00:01\n\nSlave Interface: eth1\nMII Status: up\nSpeed: 10000 Mbps\nDuplex: full\nLink Failure Count: 0\nPermanent HW addr: aa:c1:ab:f0:36:16\nSlave queue ID: 0\nAggregator ID: 1\nActor Churn State: none\nPartner Churn State: none\nActor Churned Count: 0\nPartner Churned Count: 0\ndetails actor lacp pdu:\n    system priority: 65535\n    system mac address: 02:26:00:00:00:01\n    port key: 15\n    port priority: 255\n    port number: 1\n    port state: 63\ndetails partner lacp pdu:\n    system priority: 65535\n    system mac address: 02:aa:00:00:00:01\n    oper key: 15\n    port priority: 255\n    port number: 1\n    port state: 63\n\nSlave Interface: eth2\nMII Status: up\nSpeed: 10000 Mbps\nDuplex: full\nLink Failure Count: 2\nPermanent HW addr: aa:c1:ab:a7:7b:a5\nSlave queue ID: 0\nAggregator ID: 1\nActor Churn State: none\nPartner Churn State: none\nActor Churned Count: 0\nPartner Churned Count: 1\ndetails actor lacp pdu:\n    system priority: 65535\n    system mac address: 02:26:00:00:00:01\n    port key: 15\n    port priority: 255\n    port number: 2\n    port state: 63\ndetails partner lacp pdu:\n    system priority: 65535\n    system mac address: 02:aa:00:00:00:01\n    oper key: 15\n    port priority: 255\n    port number: 1\n    port state: 63",
+      "drops": {
+        "eth1": 0,
+        "eth2": 0
+      }
+    },
+    "srv-7": {
+      "valid": false,
+      "packets": {
+        "eth1": {
+          "server": {
+            "actor": {
+              "system_priority": 65535,
+              "system": "02:26:00:00:00:07",
+              "key": 15,
+              "port_priority": 255,
+              "number": 1,
+              "state": 63,
+              "sync": true,
+              "collecting": true,
+              "distributing": true
+            },
+            "partner": {
+              "system_priority": 65535,
+              "system": "02:aa:00:00:00:07",
+              "key": 15,
+              "port_priority": 255,
+              "number": 1,
+              "state": 63,
+              "sync": true,
+              "collecting": true,
+              "distributing": true
+            },
+            "frame_hex": "0180c2000002aac1abad0238880901010114ffff022600000007000f00ff00013f0000000214ffff02aa00000007000f00ff00013f0000000310000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "pe": {
+            "actor": {
+              "system_priority": 65535,
+              "system": "02:aa:00:00:00:07",
+              "key": 15,
+              "port_priority": 255,
+              "number": 1,
+              "state": 63,
+              "sync": true,
+              "collecting": true,
+              "distributing": true
+            },
+            "partner": {
+              "system_priority": 65535,
+              "system": "02:26:00:00:00:07",
+              "key": 15,
+              "port_priority": 255,
+              "number": 1,
+              "state": 63,
+              "sync": true,
+              "collecting": true,
+              "distributing": true
+            },
+            "frame_hex": "0180c2000002aac1abffc295880901010114ffff02aa00000007000f00ff00013f0000000214ffff022600000007000f00ff00013f0000000310000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          }
+        },
+        "eth2": {
+          "server": {
+            "actor": {
+              "system_priority": 65535,
+              "system": "02:26:00:00:00:07",
+              "key": 15,
+              "port_priority": 255,
+              "number": 2,
+              "state": 63,
+              "sync": true,
+              "collecting": true,
+              "distributing": true
+            },
+            "partner": {
+              "system_priority": 65535,
+              "system": "02:aa:00:00:00:07",
+              "key": 15,
+              "port_priority": 255,
+              "number": 1,
+              "state": 63,
+              "sync": true,
+              "collecting": true,
+              "distributing": true
+            },
+            "frame_hex": "0180c2000002aac1abfc7f5c880901010114ffff022600000007000f00ff00023f0000000214ffff02aa00000007000f00ff00013f0000000310000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "pe": {
+            "actor": {
+              "system_priority": 65535,
+              "system": "02:aa:00:00:00:07",
+              "key": 15,
+              "port_priority": 255,
+              "number": 1,
+              "state": 63,
+              "sync": true,
+              "collecting": true,
+              "distributing": true
+            },
+            "partner": {
+              "system_priority": 65535,
+              "system": "02:26:00:00:00:07",
+              "key": 15,
+              "port_priority": 255,
+              "number": 2,
+              "state": 63,
+              "sync": true,
+              "collecting": true,
+              "distributing": true
+            },
+            "frame_hex": "0180c2000002aac1ab28bc90880901010114ffff02aa00000007000f00ff00013f0000000214ffff022600000007000f00ff00023f0000000310000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+          }
+        }
+      },
+      "aggregator_ids": [
+        "1",
+        "1",
+        "1"
+      ],
+      "bond": "Ethernet Channel Bonding Driver: v6.12.118+deb13-amd64\n\nBonding Mode: IEEE 802.3ad Dynamic link aggregation\nTransmit Hash Policy: layer3+4 (1)\nMII Status: up\nMII Polling Interval (ms): 100\nUp Delay (ms): 0\nDown Delay (ms): 0\nPeer Notification Delay (ms): 0\n\n802.3ad info\nLACP active: on\nLACP rate: fast\nMin links: 1\nAggregator selection policy (ad_select): stable\nSystem priority: 65535\nSystem MAC address: 02:26:00:00:00:07\nActive Aggregator Info:\n\tAggregator ID: 1\n\tNumber of ports: 2\n\tActor Key: 15\n\tPartner Key: 15\n\tPartner Mac Address: 02:aa:00:00:00:07\n\nSlave Interface: eth1\nMII Status: up\nSpeed: 10000 Mbps\nDuplex: full\nLink Failure Count: 2\nPermanent HW addr: aa:c1:ab:ad:02:38\nSlave queue ID: 0\nAggregator ID: 1\nActor Churn State: none\nPartner Churn State: none\nActor Churned Count: 0\nPartner Churned Count: 1\ndetails actor lacp pdu:\n    system priority: 65535\n    system mac address: 02:26:00:00:00:07\n    port key: 15\n    port priority: 255\n    port number: 1\n    port state: 63\ndetails partner lacp pdu:\n    system priority: 65535\n    system mac address: 02:aa:00:00:00:07\n    oper key: 15\n    port priority: 255\n    port number: 1\n    port state: 63\n\nSlave Interface: eth2\nMII Status: up\nSpeed: 10000 Mbps\nDuplex: full\nLink Failure Count: 5\nPermanent HW addr: aa:c1:ab:fc:7f:5c\nSlave queue ID: 0\nAggregator ID: 1\nActor Churn State: none\nPartner Churn State: none\nActor Churned Count: 0\nPartner Churned Count: 0\ndetails actor lacp pdu:\n    system priority: 65535\n    system mac address: 02:26:00:00:00:07\n    port key: 15\n    port priority: 255\n    port number: 2\n    port state: 63\ndetails partner lacp pdu:\n    system priority: 65535\n    system mac address: 02:aa:00:00:00:07\n    oper key: 15\n    port priority: 255\n    port number: 1\n    port state: 63",
+      "drops": {
+        "eth1": 0,
+        "eth2": 0
+      }
+    }
+  }
+}
